@@ -7,6 +7,11 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @Getter
 @AllArgsConstructor
 public enum PlatformTypeEnum {
@@ -17,10 +22,19 @@ public enum PlatformTypeEnum {
     private Integer id;
     private String desc;
 
+    /**
+     *
+     * @param id
+     * @return 临时
+     */
     public static PlatformTypeEnum findOne(Integer id) {
         return Arrays.stream(PlatformTypeEnum.values()).filter(type -> type.getId().equals(id)).findAny().orElse(null);
     }
 
+    /**
+     *
+     * @return 临时
+     */
     public static List<GlobalSelectRspDTO> toList() {
         List<GlobalSelectRspDTO> list = new ArrayList<>();
         for (PlatformTypeEnum e : PlatformTypeEnum.values()) {

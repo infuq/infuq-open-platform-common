@@ -8,6 +8,8 @@ import lombok.NoArgsConstructor;
 
 /**
  * 钉钉群助手消息对象
+ *
+ * @author infuq
  */
 @Data
 @AllArgsConstructor

@@ -4,7 +4,11 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 public interface RedisService {
 
     /**

@@ -12,22 +12,12 @@ import java.util.List;
 /**
  * 回执状态
  *
+ * @author infuq
+ *
  */
 @Getter
 @AllArgsConstructor
 public enum ReceiptStatusEnum {
-
-    /**
-     * 状态流转图
-     *
-     *     +--> 1
-     *     |
-     *  ---+          +--> 3
-     *     |          |
-     *     +--> 2 ----+
-     *                |
-     *                +--> 4
-     */
 
     NO_RECEIPT(1, "无需回执"),
     WAIT_RECEIPT(2, "等待回执"),
@@ -38,11 +28,20 @@ public enum ReceiptStatusEnum {
     private Integer id;
     private String desc;
 
+    /**
+     *
+     * @param id
+     * @return 临时
+     */
     public static ReceiptStatusEnum findOne(Integer id) {
         return Arrays.stream(ReceiptStatusEnum.values())
                 .filter(type -> type.getId().equals(id)).findAny().orElse(null);
     }
 
+    /**
+     *
+     * @return 临时
+     */
     public static List<GlobalSelectRspDTO> toList() {
         List<GlobalSelectRspDTO> list = new ArrayList<>();
         for (ReceiptStatusEnum e : ReceiptStatusEnum.values()) {

@@ -6,7 +6,11 @@ import org.apache.commons.lang3.StringUtils;
 
 import java.util.Arrays;
 
-
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @Getter
 @AllArgsConstructor
 public enum OperationTypeEnum {
@@ -19,6 +23,11 @@ public enum OperationTypeEnum {
     private final String shortName;
     private final String desc;
 
+    /**
+     *
+     * @param shortName
+     * @return 临时
+     */
     public static OperationTypeEnum findByShortName(String shortName) {
         if (StringUtils.isEmpty(shortName)) {
             return null;

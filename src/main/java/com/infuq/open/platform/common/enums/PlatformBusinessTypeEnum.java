@@ -7,6 +7,8 @@ import lombok.Getter;
  * 业务类型
  * 与 PlatformBusinessOperationTypeEnum 紧密联系
  *
+ * @author infuq
+ *
  */
 @Getter
 @AllArgsConstructor

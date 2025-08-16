@@ -11,21 +11,12 @@ import java.util.List;
 /**
  * 推送状态
  *
+ * @author infuq
+ *
  */
 @Getter
 @AllArgsConstructor
 public enum PushStatusEnum {
-
-
-    /**
-     * 状态流转图
-     *
-     *            +--> 2
-     *            |
-     *  --> 1 ----+--> 95
-     *            |
-     *            +--> 92
-     */
 
     CREATE_SUCCESS(1, "创建成功"),
     PUSH_SUCCESS(2, "推送成功"),
@@ -35,10 +26,19 @@ public enum PushStatusEnum {
     private Integer id;
     private String desc;
 
+    /**
+     *
+     * @param id
+     * @return 临时
+     */
     public static PushStatusEnum findOne(Integer id) {
         return Arrays.stream(PushStatusEnum.values()).filter(type -> type.getId().equals(id)).findAny().orElse(null);
     }
 
+    /**
+     *
+     * @return 临时
+     */
     public static List<GlobalSelectRspDTO> toList() {
         List<GlobalSelectRspDTO> list = new ArrayList<>();
         for (PushStatusEnum e : PushStatusEnum.values()) {

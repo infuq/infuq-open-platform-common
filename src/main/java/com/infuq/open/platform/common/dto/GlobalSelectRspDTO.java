@@ -7,6 +7,8 @@ import lombok.NoArgsConstructor;
 
 /**
  * 全局下拉框返回(带类型)
+ *
+ * @author infuq
  */
 @Data
 @AllArgsConstructor

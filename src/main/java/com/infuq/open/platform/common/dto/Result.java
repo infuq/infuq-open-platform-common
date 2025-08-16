@@ -6,6 +6,11 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @Data
 @AllArgsConstructor
 @NoArgsConstructor

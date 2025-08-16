@@ -6,7 +6,11 @@ import lombok.NoArgsConstructor;
 
 import java.time.format.DateTimeFormatter;
 
-
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class GlobalConstant {
 

@@ -9,6 +9,8 @@ import java.util.List;
 /**
  * 开放API数据接口分页返回类
  *
+ * @author infuq
+ *
  */
 @Data
 @JsonInclude(JsonInclude.Include.NON_NULL)

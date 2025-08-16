@@ -14,11 +14,24 @@ import java.nio.charset.StandardCharsets;
 import java.util.List;
 import java.util.Map;
 
-
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @Slf4j
 public class PostHttpHelper {
 
 
+    /**
+     *
+     * @param data
+     * @param url
+     * @param respClazz
+     * @param headerParams
+     * @return 临时
+     * @param <T>
+     */
     public static <T> Result<List<T>> send(Object data, String url, Class<T> respClazz, Map<String, String> headerParams) {
         OkHttpClient client = new OkHttpClient().newBuilder().build();
 
@@ -67,6 +80,15 @@ public class PostHttpHelper {
         }
     }
 
+    /**
+     *
+     * @param data
+     * @param url
+     * @param respClazz
+     * @param headerParams
+     * @return 临时
+     * @param <T>
+     */
     public static <T> Result2<T> send3(Object data, String url, Class<T> respClazz, Map<String, String> headerParams) {
         OkHttpClient client = new OkHttpClient().newBuilder().build();
 
@@ -92,6 +114,13 @@ public class PostHttpHelper {
         }
     }
 
+    /**
+     *
+     * @param data
+     * @param url
+     * @param headerParams
+     * @return 临时
+     */
     private static Request createRequest(Object data, String url, Map<String, String> headerParams) {
         MediaType mediaType = MediaType.parse("application/json");
         RequestBody body = RequestBody.create(mediaType, JSON.toJSONString(data));
@@ -109,6 +138,11 @@ public class PostHttpHelper {
     }
 
 
+    /**
+     *
+     * @param headerParams
+     * @return 临时
+     */
     static Headers setHeaderParams(Map<String, String> headerParams) {
         Headers headers;
         Headers.Builder headersbuilder = new Headers.Builder();

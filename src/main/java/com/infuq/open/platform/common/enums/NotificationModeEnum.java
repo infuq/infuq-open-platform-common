@@ -12,6 +12,8 @@ import java.util.Objects;
 /**
  * 应用通知方式枚举
  *
+ * @author infuq
+ *
  */
 @Getter
 @AllArgsConstructor
@@ -23,11 +25,20 @@ public enum NotificationModeEnum {
     private final Integer value;
     private final String desc;
 
+    /**
+     *
+     * @param value
+     * @return 临时
+     */
     public static NotificationModeEnum findOne(Integer value) {
         return Arrays.stream(NotificationModeEnum.values())
                 .filter(type -> Objects.equals(type.getValue(), value)).findAny().orElse(null);
     }
 
+    /**
+     *
+     * @return 临时
+     */
     public static List<GlobalSelectRspDTO> toList() {
         List<GlobalSelectRspDTO> list = new ArrayList<>();
         for (NotificationModeEnum e : NotificationModeEnum.values()) {

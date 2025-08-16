@@ -3,7 +3,11 @@ package com.infuq.open.platform.common.constant;
 import lombok.AccessLevel;
 import lombok.NoArgsConstructor;
 
-
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class ServiceConstant {
 

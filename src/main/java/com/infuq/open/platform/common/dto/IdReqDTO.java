@@ -7,6 +7,8 @@ import javax.validation.constraints.NotBlank;
 
 /**
  * ID统一请求体
+ *
+ * @author infuq
  */
 @Data
 public class IdReqDTO {

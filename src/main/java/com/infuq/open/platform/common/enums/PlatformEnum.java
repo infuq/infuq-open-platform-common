@@ -6,6 +6,11 @@ import lombok.Getter;
 
 import java.util.Arrays;
 
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @Getter
 @AllArgsConstructor
 public enum PlatformEnum {
@@ -31,6 +36,11 @@ public enum PlatformEnum {
     private String code;
     private String desc;
 
+    /**
+     *
+     * @param code
+     * @return 临时
+     */
     public static PlatformEnum findOne(String code) {
         return Arrays.stream(PlatformEnum.values())
                 .filter(type -> type.getCode().equals(code)).findAny().orElse(null);

@@ -3,6 +3,8 @@ package com.infuq.open.platform.common.constant;
 /**
  * 开发接口相关常量
  *
+ * @author infuq
+ *
  */
 public class OpenInterfaceConstant {
 

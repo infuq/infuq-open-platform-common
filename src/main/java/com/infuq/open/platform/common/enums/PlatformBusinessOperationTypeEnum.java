@@ -13,6 +13,8 @@ import java.util.List;
 
 /**
  * 业务具体的操作类型
+ *
+ * @author infuq
  */
 @Getter
 @AllArgsConstructor
@@ -422,25 +424,22 @@ public enum PlatformBusinessOperationTypeEnum {
     private final SupportPlatform[] supportPlatforms;
 
 
+    /**
+     *
+     * @param code
+     * @return 临时
+     */
     public static PlatformBusinessOperationTypeEnum findOne(String code) {
         return Arrays.stream(PlatformBusinessOperationTypeEnum.values()).filter(type -> type.newCode.equals(code)).findAny().orElse(null);
     }
-
-//
-//    @Deprecated
-//    public static List<GlobalSelectRspDTO> toList() {
-//        List<GlobalSelectRspDTO> list = new ArrayList<>();
-//        for (PlatformBusinessOperationTypeEnum e : PlatformBusinessOperationTypeEnum.values()) {
-//            list.add(GlobalSelectRspDTO.builder().dictValue(e.code).dictLabel(e.getDesc()).build());
-//        }
-//        return list;
-//    }
 
 
     /**
      * 提供前端展示
      * 返回与该平台相关的业务
      *
+     * @param platform
+     * @return 临时
      */
     public static List<GlobalSelectRspDTO> toViewList(PlatformEnum platform) {
         List<GlobalSelectRspDTO> orderList = new ArrayList<>();
@@ -482,6 +481,9 @@ public enum PlatformBusinessOperationTypeEnum {
     /**
      * 编码在平台对应的描述信息
      *
+     * @param platform
+     * @param newCode
+     * @return 临时
      */
     public static String findDesc(PlatformEnum platform, String newCode) {
 

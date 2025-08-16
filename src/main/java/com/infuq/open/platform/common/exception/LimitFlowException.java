@@ -2,6 +2,8 @@ package com.infuq.open.platform.common.exception;
 
 /**
  * 限流异常
+ *
+ * @author infuq
  */
 public class LimitFlowException extends RuntimeException {
 
@@ -10,10 +12,9 @@ public class LimitFlowException extends RuntimeException {
     }
 
     /**
-     * 断言为true false抛出异常
      *
      * @param expression
-     * @param message    异常消息
+     * @param message
      */
     public static void isTrue(boolean expression, String message) {
         if (!expression) {

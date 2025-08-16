@@ -7,7 +7,11 @@ import lombok.ToString;
 
 import java.io.Serializable;
 
-
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @Data
 @ToString
 @NoArgsConstructor

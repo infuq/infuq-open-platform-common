@@ -6,6 +6,8 @@ import lombok.Data;
 /**
  * 开放API数据接口返回类
  *
+ * @author infuq
+ *
  */
 @Data
 public class OpenResult<T> {

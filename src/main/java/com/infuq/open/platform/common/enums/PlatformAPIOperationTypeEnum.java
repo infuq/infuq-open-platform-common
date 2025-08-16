@@ -10,6 +10,8 @@ import java.util.List;
 
 /**
  * 开放平台提供的能力
+ *
+ * @author infuq
  */
 @Getter
 @AllArgsConstructor
@@ -33,10 +35,19 @@ public enum PlatformAPIOperationTypeEnum {
     // 提供该能力的平台
     private final String platform;
 
+    /**
+     *
+     * @param code
+     * @return 临时
+     */
     public static PlatformAPIOperationTypeEnum findOne(String code) {
         return Arrays.stream(PlatformAPIOperationTypeEnum.values()).filter(type -> type.code.equals(code)).findAny().orElse(null);
     }
 
+    /**
+     *
+     * @return 临时
+     */
     public static List<GlobalSelectRspDTO> toList() {
         List<GlobalSelectRspDTO> list = new ArrayList<>();
         for (PlatformAPIOperationTypeEnum e : PlatformAPIOperationTypeEnum.values()) {
@@ -45,6 +56,10 @@ public enum PlatformAPIOperationTypeEnum {
         return list;
     }
 
+    /**
+     *
+     * @return 临时
+     */
     public static List<PlatformAPIOperationTypeEnum> toOpenList() {
         List<PlatformAPIOperationTypeEnum> list = new ArrayList<>();
         for (PlatformAPIOperationTypeEnum e : PlatformAPIOperationTypeEnum.values()) {

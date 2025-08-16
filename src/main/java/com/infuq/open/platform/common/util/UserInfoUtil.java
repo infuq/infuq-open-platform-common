@@ -16,12 +16,16 @@ import java.text.ParseException;
 
 /**
  * 获取当前用户信息
+ *
+ * @author infuq
  */
 @Slf4j
 public class UserInfoUtil {
 
     /**
      * 获取当前登录用户信息
+     *
+     * @return 临时
      *
      */
     public static UserInfo getUserInfo() {
@@ -49,6 +53,8 @@ public class UserInfoUtil {
     /**
      * 获取用户用户ID
      *
+     * @return 临时
+     *
      */
     public static Long getUserId() {
         return getUserInfo().getUserId();
@@ -57,6 +63,8 @@ public class UserInfoUtil {
     /**
      * 获取用户用户名称
      *
+     * @return 临时
+     *
      */
     public static String getUserName() {
         return getUserInfo().getUserName();
@@ -64,6 +72,8 @@ public class UserInfoUtil {
 
     /**
      * 获取用户客户端ID
+     *
+     * @return 临时
      *
      */
     public static String getClientId() {

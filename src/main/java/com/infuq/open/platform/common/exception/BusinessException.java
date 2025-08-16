@@ -8,6 +8,11 @@ import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
 
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 public class BusinessException extends RuntimeException {
 
     public BusinessException() {
@@ -31,56 +36,58 @@ public class BusinessException extends RuntimeException {
     }
 
     /**
-     * 断言不为0 为0抛出异常
      *
+     * @param i
+     * @param message
      */
     public static void notZero(long i, String message) {
         isTrue(i != 0, message);
     }
 
     /**
-     * 断言为0 不为0抛出异常
      *
+     * @param i
+     * @param message
      */
     public static void isZero(long i, String message) {
         isTrue(i == 0, message);
     }
 
     /**
-     * 断言为null 不为null抛出异常
      *
+     * @param object
+     * @param message
      */
     public static void isNull(Object object, String message) {
         isTrue(object == null, message);
     }
 
     /**
-     * 断言不为null 为null抛出异常
      *
+     * @param object
+     * @param message
      */
     public static void notNull(Object object, String message) {
         isTrue(object != null, message);
     }
 
     /**
-     * 断言不为null 不为null抛出异常
      *
      * @param object
-     * @param message  异常消息
-     * @param consumer 抛出异常前的消息处理
+     * @param message
+     * @param consumer
      * @param t
-     * @param
+     * @param <T>
      */
     public static <T> void notNull(Object object, String message, Consumer<T> consumer, T t) {
         isTrue(object != null, message, consumer, t);
     }
 
     /**
-     * 断言不为null 不为null抛出异常
      *
      * @param object
-     * @param message  异常消息
-     * @param consumer 抛出异常前的消息处理
+     * @param message
+     * @param consumer
      * @param t
      * @param u
      * @param <T>
@@ -91,10 +98,9 @@ public class BusinessException extends RuntimeException {
     }
 
     /**
-     * 断言为true false抛出异常
      *
      * @param object
-     * @param supplier   异常提示
+     * @param supplier
      */
     public static void notNull(Object object, Supplier<String> supplier) {
         if (Objects.isNull(object)) {
@@ -103,30 +109,27 @@ public class BusinessException extends RuntimeException {
     }
 
     /**
-     * 断言集合为空 不为空抛出异常
      *
      * @param object
-     * @param message 异常消息
+     * @param message
      */
     public static void isEmpty(Object object, String message) {
         isTrue(ObjectUtils.isEmpty(object), message);
     }
 
     /**
-     * 断言集合不为空 为空抛出异常
      *
      * @param object
-     * @param message 异常消息
+     * @param message
      */
     public static void notEmpty(Object object, String message) {
         isTrue(!ObjectUtils.isEmpty(object), message);
     }
 
     /**
-     * 断言为true false抛出异常
      *
      * @param expression
-     * @param message    异常消息
+     * @param message
      */
     public static void isTrue(boolean expression, String message) {
         if (!expression) {
@@ -135,10 +138,9 @@ public class BusinessException extends RuntimeException {
     }
 
     /**
-     * 断言为true false抛出异常
      *
      * @param expression
-     * @param supplier   异常提示
+     * @param supplier
      */
     public static void isTrue(boolean expression, Supplier<String> supplier) {
         if (!expression) {
@@ -147,11 +149,10 @@ public class BusinessException extends RuntimeException {
     }
 
     /**
-     * 断言为true false抛出异常
      *
      * @param expression
-     * @param message    异常消息
-     * @param consumer   抛出异常前的消息处理
+     * @param message
+     * @param consumer
      * @param t
      * @param <T>
      */
@@ -163,11 +164,10 @@ public class BusinessException extends RuntimeException {
     }
 
     /**
-     * 断言为true false抛出异常
      *
      * @param expression
-     * @param message    异常消息
-     * @param consumer   抛出异常前的消息处理
+     * @param message
+     * @param consumer
      * @param t
      * @param u
      * @param <T>
@@ -181,10 +181,9 @@ public class BusinessException extends RuntimeException {
     }
 
     /**
-     * 断言为false true抛出异常
      *
      * @param expression
-     * @param message    异常消息
+     * @param message
      */
     public static void notTrue(boolean expression, String message) {
         if (expression) {

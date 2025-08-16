@@ -5,6 +5,8 @@ import lombok.NoArgsConstructor;
 
 /**
  * 权限相关常量定义
+ *
+ * @author infuq
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class AuthConstant {

@@ -6,6 +6,8 @@ import lombok.NoArgsConstructor;
 
 /**
  * 分页参数
+ *
+ * @author infuq
  */
 @Data
 @AllArgsConstructor

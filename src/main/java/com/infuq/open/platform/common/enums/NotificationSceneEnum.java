@@ -12,6 +12,8 @@ import java.util.Objects;
 /**
  * 应用通知场景枚举
  *
+ * @author infuq
+ *
  */
 @Getter
 @AllArgsConstructor
@@ -25,11 +27,20 @@ public enum NotificationSceneEnum {
     private final Integer value;
     private final String desc;
 
+    /**
+     *
+     * @param value
+     * @return 临时
+     */
     public static NotificationSceneEnum findOne(Integer value) {
         return Arrays.stream(NotificationSceneEnum.values())
                 .filter(type -> Objects.equals(type.getValue(), value)).findAny().orElse(null);
     }
 
+    /**
+     *
+     * @return 临时
+     */
     public static List<GlobalSelectRspDTO> toList() {
         List<GlobalSelectRspDTO> list = new ArrayList<>();
         for (NotificationSceneEnum e : NotificationSceneEnum.values()) {

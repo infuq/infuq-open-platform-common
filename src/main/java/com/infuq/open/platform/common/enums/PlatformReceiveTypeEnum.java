@@ -8,6 +8,8 @@ import java.util.Arrays;
 /**
  * 接收类型
  *
+ * @author infuq
+ *
  */
 @Getter
 @AllArgsConstructor
@@ -125,6 +127,11 @@ public enum PlatformReceiveTypeEnum {
     // 1: 回调  0:推送
     private Integer callback;
 
+    /**
+     *
+     * @param id
+     * @return 临时
+     */
     public static PlatformReceiveTypeEnum findOne(Integer id) {
         return Arrays.stream(PlatformReceiveTypeEnum.values()).filter(type -> type.getId().equals(id)).findAny().orElse(null);
     }

@@ -5,6 +5,8 @@ import lombok.Getter;
 
 /**
  * 系统响应错误信息枚举
+ *
+ * @author infuq
  */
 @Getter
 @AllArgsConstructor

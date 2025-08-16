@@ -8,6 +8,8 @@ import java.util.List;
 
 /**
  * 登录用户信息
+ *
+ * @author infuq
  */
 @Data
 @Builder

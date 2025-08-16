@@ -5,6 +5,11 @@ import java.util.Arrays;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @Getter
 @AllArgsConstructor
 public enum DeleteEnum {
@@ -14,6 +19,11 @@ public enum DeleteEnum {
     private Integer id;
     private String desc;
 
+    /**
+     *
+     * @param id
+     * @return 临时
+     */
     public static DeleteEnum findOne(Integer id) {
         return Arrays.stream(DeleteEnum.values())
                 .filter(type -> type.getId().equals(id)).findAny().orElse(null);

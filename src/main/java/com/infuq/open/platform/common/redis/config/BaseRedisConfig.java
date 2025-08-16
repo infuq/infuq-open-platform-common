@@ -19,9 +19,18 @@ import org.springframework.data.redis.serializer.StringRedisSerializer;
 
 import java.time.Duration;
 
-
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 public class BaseRedisConfig {
 
+    /**
+     *
+     * @param redisConnectionFactory
+     * @return 临时
+     */
     @Bean
     public RedisTemplate<String, Object> redisTemplate(RedisConnectionFactory redisConnectionFactory) {
         RedisSerializer<Object> serializer = redisSerializer();
@@ -35,6 +44,10 @@ public class BaseRedisConfig {
         return redisTemplate;
     }
 
+    /**
+     *
+     * @return 临时
+     */
     @Bean
     public RedisSerializer<Object> redisSerializer() {
         //创建JSON序列化器
@@ -47,6 +60,11 @@ public class BaseRedisConfig {
         return serializer;
     }
 
+    /**
+     *
+     * @param redisConnectionFactory
+     * @return 临时
+     */
     @Bean
     public RedisCacheManager redisCacheManager(RedisConnectionFactory redisConnectionFactory) {
         RedisCacheWriter redisCacheWriter = RedisCacheWriter.nonLockingRedisCacheWriter(redisConnectionFactory);
@@ -57,6 +75,10 @@ public class BaseRedisConfig {
     }
 
 
+    /**
+     *
+     * @return 临时
+     */
     @Bean
     public RedisService redisService(){
         return new RedisServiceImpl();

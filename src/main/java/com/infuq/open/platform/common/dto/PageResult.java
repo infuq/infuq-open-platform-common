@@ -5,7 +5,11 @@ import lombok.Data;
 import java.util.Collections;
 import java.util.List;
 
-
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @Data
 public class PageResult<T> extends Result<List<T>> {
 

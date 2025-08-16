@@ -2,7 +2,11 @@ package com.infuq.open.platform.common.pojo;
 
 import lombok.Data;
 
-
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @Data
 public abstract class DingtalkContent {
 

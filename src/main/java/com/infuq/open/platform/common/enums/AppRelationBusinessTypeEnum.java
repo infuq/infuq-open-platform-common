@@ -8,6 +8,11 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
+/**
+ * 临时
+ *
+ * @author infuq
+ */
 @Getter
 @AllArgsConstructor
 public enum AppRelationBusinessTypeEnum {
@@ -34,18 +39,30 @@ public enum AppRelationBusinessTypeEnum {
     private Integer id;
     private String desc;
 
+    /**
+     *
+     * @param id
+     * @return 临时
+     */
     public static AppRelationBusinessTypeEnum findOne(Integer id) {
         return Arrays.stream(AppRelationBusinessTypeEnum.values())
                 .filter(type -> type.getId().equals(id)).findAny().orElse(null);
     }
 
-
+    /**
+     *
+     * @param desc
+     * @return 临时
+     */
     public static AppRelationBusinessTypeEnum findOne(String desc) {
         return Arrays.stream(AppRelationBusinessTypeEnum.values())
                 .filter(type -> type.getDesc().equals(desc)).findAny().orElse(null);
     }
 
-
+    /**
+     *
+     * @return 临时
+     */
     public static List<GlobalSelectRspDTO> toOtherList() {
         List<GlobalSelectRspDTO> list = new ArrayList<>();
 
@@ -61,6 +78,10 @@ public enum AppRelationBusinessTypeEnum {
         return list;
     }
 
+    /**
+     *
+     * @return 临时
+     */
     public static List<Integer> toOtherIdList() {
         List<Integer> otherIdList = new ArrayList<>();
 
@@ -68,7 +89,6 @@ public enum AppRelationBusinessTypeEnum {
         otherList.forEach(v -> {
             otherIdList.add(Integer.valueOf(v.getDictValue().toString()));
         });
-
 
         return otherIdList;
     }
